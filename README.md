@@ -85,5 +85,4 @@ Simply copy `c_logger.h` into your project and include it where needed. No compi
 ## License
 
 MIT License
-# c_logger
-# c_logger
+
